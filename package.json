@@ -1,0 +1,17 @@
+{
+  "name": "hispana-bot",
+  "version": "1.0.0",
+  "description": "Bot Hispana Percusion",
+  "main": "bot_hispana.js",
+  "scripts": {
+    "start": "node bot_hispana.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "axios": "^1.6.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
